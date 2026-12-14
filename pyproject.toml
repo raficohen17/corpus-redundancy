@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "corpus-redundancy"
+version = "1.0.0"
+description = "Fingerprint-based redundancy reduction for text corpora (legacy 2011 research code, ported to Python 3)"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Raphael Cohen" }]
+keywords = ["nlp", "deduplication", "near-duplicate", "fingerprinting", "ehr", "corpus"]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Paper = "https://doi.org/10.1186/1471-2105-14-10"
+"Original SourceForge project" = "https://sourceforge.net/projects/corpusredundanc/"
+
+[project.scripts]
+corpus-redundancy = "corpus_redundancy.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
