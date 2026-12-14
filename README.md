@@ -1,6 +1,8 @@
 # Corpus redundancy manager
 
-> **Legacy project (2011).** This is research code I wrote in 2011 at the
+**An early text-deduplication effort, from 2011.**
+
+> **Legacy project (2011), early dedup work.** This is research code I wrote in 2011 at the
 > Computer Science Department of Ben-Gurion University, originally published
 > on SourceForge as
 > [corpusredundanc](https://sourceforge.net/projects/corpusredundanc/).
@@ -11,7 +13,9 @@ Redundancy from copy-paste operations in text creates bias in machine learning
 for NLP. This tool takes a directory of text documents and produces a subset of
 those documents with an upper bound on the similarity between any two of them.
 
-It is an early piece of corpus deduplication work: years before near-duplicate
+## Early dedup work
+
+This is an early piece of corpus deduplication work: years before near-duplicate
 removal became a routine step in preparing training corpora for language
 models, it showed on clinical notes that copy-pasted text distorts what
 text-mining models learn, and that a cheap fingerprinting pass fixes it.
