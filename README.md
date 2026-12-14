@@ -20,6 +20,9 @@ removal became a routine step in preparing training corpora for language
 models, it showed on clinical notes that copy-pasted text distorts what
 text-mining models learn, and that a cheap fingerprinting pass fixes it.
 
+At the time the work was rejected from top ML and NLP venues such as NeurIPS
+and ACL. It was eventually published in *BMC Bioinformatics* in 2013.
+
 ## The paper
 
 Cohen R, Elhadad M, Elhadad N.
